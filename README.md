@@ -1,7 +1,7 @@
 # Spydecy - Self-Hosted Python/C-to-Rust Compiler-Debugger
 
 [![Crates.io](https://img.shields.io/crates/v/spydecy.svg)](https://crates.io/crates/spydecy)
-[![CI Status](https://github.com/noahgift/spydecy/workflows/CI%20-%20Quality%20Gates/badge.svg)](https://github.com/noahgift/spydecy/actions)
+[![CI Status](https://github.com/paiml/spydecy/workflows/CI%20-%20Quality%20Gates/badge.svg)](https://github.com/paiml/spydecy/actions)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](https://opensource.org/licenses/MIT)
 [![Downloads](https://img.shields.io/crates/d/spydecy.svg)](https://crates.io/crates/spydecy)
 
@@ -50,7 +50,7 @@ spydecy --version
 
 ```bash
 # Clone repository
-git clone https://github.com/noahgift/spydecy.git
+git clone https://github.com/paiml/spydecy.git
 cd spydecy
 
 # Install all development tools
@@ -130,7 +130,7 @@ def get_config_value(config_map):
   2. append() + PyList_Append() → Vec::push()
   3. get() + PyDict_GetItem() → HashMap::get()
 
-📖 For custom patterns, see: https://github.com/noahgift/spydecy
+📖 For custom patterns, see: https://github.com/paiml/spydecy
 ```
 
 ### Phase 2.1: Full Argument Support ✅
@@ -296,8 +296,8 @@ Pre-commit hooks automatically enforce quality gates:
 ## 📜 License
 
 Licensed under either of:
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
-- MIT license ([LICENSE-MIT](LICENSE-MIT))
+- Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+- MIT license ([LICENSE](LICENSE))
 
 at your option.
 
